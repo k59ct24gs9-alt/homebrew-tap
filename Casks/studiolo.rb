@@ -1,6 +1,6 @@
 cask "studiolo" do
-  version "2.1.5"
-  sha256 "64c5557c284334069eee280b9fa15ae59fa61d8438bd7e40fe0b31130a169661"
+  version "2.1.8"
+  sha256 "54a1c3493ae1a0d6c1632382c2c8016a7efdf7c7dc509dc15f4326f0289b639e"
 
   url "https://github.com/k59ct24gs9-alt/homebrew-tap/releases/download/v#{version}/Studiolo-#{version}.dmg"
   name "Studiolo"
